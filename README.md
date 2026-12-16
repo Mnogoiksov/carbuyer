@@ -42,3 +42,16 @@ TypeScript · React · Next.js · Python · FastAPI · SQLite · REST APIs · AI
 ## Repository scope
 
 This public showcase intentionally excludes the private auction assistant, its userscript, bidding and valuation rules, auction-specific automation, collectors, stored auction data, database dumps and credentials. No automated bidding or live auction access is included.
+
+## Application screenshots
+
+Captured from the original application running locally against a fresh isolated demonstration database. The listings, mileage, bids and locations are synthetic examples; displayed cost estimates are illustrative. Live auction sources, external requests and browser write operations were disabled. No real VINs, auction credentials, collector configurations, or proprietary strategy code are included in these captures.
+
+### Vehicle research catalog
+
+![Vehicle research catalog](screenshots/01-research-catalog.png)
+
+### Manual vehicle entry — filled demonstration form
+
+![Manual vehicle entry](screenshots/02-manual-lot-form.png)
+
