@@ -55,3 +55,20 @@ Captured from the original application running locally against a fresh isolated 
 
 ![Manual vehicle entry](screenshots/02-manual-lot-form.png)
 
+### Vehicle details and acquisition cost breakdown
+
+![Vehicle details and acquisition cost breakdown](screenshots/03-vehicle-details.png)
+
+### Advanced catalog filters
+
+![Advanced catalog filters](screenshots/04-advanced-catalog.png)
+
+### Calculated bid envelope — parts-only demo
+
+![Calculated bid envelope — parts-only demo](screenshots/05-bid-calculator.png)
+
+### Photo repair estimate input — providers offline
+
+![Photo repair estimate input — providers offline](screenshots/06-photo-repair-estimate.png)
+
+The bid calculator ran against the isolated local API using illustrative input values and saved its result only to the demonstration database. Labor is excluded. The photo-estimation screenshot shows the input screen only; AI providers were not connected and no image analysis was performed.
