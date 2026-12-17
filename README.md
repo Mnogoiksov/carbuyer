@@ -67,6 +67,12 @@ Captured from the original application running locally against a fresh isolated 
 
 ![Calculated bid envelope — parts-only demo](screenshots/05-bid-calculator.png)
 
+### VIN-based parts search and offer comparison
+
+![VIN-based parts search and offer comparison](screenshots/08-parts-search.png)
+
+This capture shows the parts research form only. No VIN lookup, external parts retrieval or live offer comparison was run.
+
 ### Photo repair estimate input — providers offline
 
 ![Photo repair estimate input — providers offline](screenshots/06-photo-repair-estimate.png)
